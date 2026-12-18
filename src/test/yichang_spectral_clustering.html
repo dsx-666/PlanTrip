@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c61217f9c468d382aa2bbb6a519350b9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c61217f9c468d382aa2bbb6a519350b9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c61217f9c468d382aa2bbb6a519350b9 = L.map(
+                "map_c61217f9c468d382aa2bbb6a519350b9",
+                {
+                    center: [30.717365625, 111.25821699999999],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e109e614ee991244a30bcbdb81dbed0a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e109e614ee991244a30bcbdb81dbed0a.addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var marker_7a97436d3b3fb8ac303384165aea2ab5 = L.marker(
+                [30.682259, 111.279625],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_de1a45f64cdd9ce6878eea9584eb6be9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08aef90c4e57e6f09f2fa3ab2508fabc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23db92af3a6fdfa4e3ad8b56a40bf0fd = $(`<div id="html_23db92af3a6fdfa4e3ad8b56a40bf0fd" style="width: 100.0%; height: 100.0%;">磨基山森林公园<br>分组: 2</div>`)[0];
+                popup_08aef90c4e57e6f09f2fa3ab2508fabc.setContent(html_23db92af3a6fdfa4e3ad8b56a40bf0fd);
+            
+        
+
+        marker_7a97436d3b3fb8ac303384165aea2ab5.bindPopup(popup_08aef90c4e57e6f09f2fa3ab2508fabc)
+        ;
+
+        
+    
+    
+            marker_7a97436d3b3fb8ac303384165aea2ab5.bindTooltip(
+                `<div>
+                     磨基山森林公园
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7a97436d3b3fb8ac303384165aea2ab5.setIcon(icon_de1a45f64cdd9ce6878eea9584eb6be9);
+            
+    
+            var marker_47e04a4633110e70767e599debddcec8 = L.marker(
+                [30.823333, 111.050556],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_adb3a2c5ecd54b45f729fe1fb5206955 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80147af2ea739dff8f06fc5b301602b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f897319313d8e3785af9b23eebb3d3d3 = $(`<div id="html_f897319313d8e3785af9b23eebb3d3d3" style="width: 100.0%; height: 100.0%;">长江三峡<br>分组: 3</div>`)[0];
+                popup_80147af2ea739dff8f06fc5b301602b5.setContent(html_f897319313d8e3785af9b23eebb3d3d3);
+            
+        
+
+        marker_47e04a4633110e70767e599debddcec8.bindPopup(popup_80147af2ea739dff8f06fc5b301602b5)
+        ;
+
+        
+    
+    
+            marker_47e04a4633110e70767e599debddcec8.bindTooltip(
+                `<div>
+                     长江三峡
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47e04a4633110e70767e599debddcec8.setIcon(icon_adb3a2c5ecd54b45f729fe1fb5206955);
+            
+    
+            var marker_6be17c049a6fbe33feb4c8376188cdd9 = L.marker(
+                [30.745833, 111.297222],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_648d90aa3965f7f23e9e40a8701ec06a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_10c91c555875928ab017c3fa32dd0106 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cbd0015c56f8d80f254731f11558221 = $(`<div id="html_3cbd0015c56f8d80f254731f11558221" style="width: 100.0%; height: 100.0%;">宜昌市葛洲坝旅游区<br>分组: 1</div>`)[0];
+                popup_10c91c555875928ab017c3fa32dd0106.setContent(html_3cbd0015c56f8d80f254731f11558221);
+            
+        
+
+        marker_6be17c049a6fbe33feb4c8376188cdd9.bindPopup(popup_10c91c555875928ab017c3fa32dd0106)
+        ;
+
+        
+    
+    
+            marker_6be17c049a6fbe33feb4c8376188cdd9.bindTooltip(
+                `<div>
+                     宜昌市葛洲坝旅游区
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6be17c049a6fbe33feb4c8376188cdd9.setIcon(icon_648d90aa3965f7f23e9e40a8701ec06a);
+            
+    
+            var marker_2ea751c02378aeb0eca9ddaf1289e65a = L.marker(
+                [30.704167, 111.283333],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_04a0877890f41416606238aac551ebf7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56cc85e137a4ea8873c71a2709481b80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5b7a01fe05dcc547aa2180508b348d9 = $(`<div id="html_a5b7a01fe05dcc547aa2180508b348d9" style="width: 100.0%; height: 100.0%;">镇江阁<br>分组: 1</div>`)[0];
+                popup_56cc85e137a4ea8873c71a2709481b80.setContent(html_a5b7a01fe05dcc547aa2180508b348d9);
+            
+        
+
+        marker_2ea751c02378aeb0eca9ddaf1289e65a.bindPopup(popup_56cc85e137a4ea8873c71a2709481b80)
+        ;
+
+        
+    
+    
+            marker_2ea751c02378aeb0eca9ddaf1289e65a.bindTooltip(
+                `<div>
+                     镇江阁
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ea751c02378aeb0eca9ddaf1289e65a.setIcon(icon_04a0877890f41416606238aac551ebf7);
+            
+    
+            var marker_563d675e41873511423098d43f437024 = L.marker(
+                [30.708889, 111.273056],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_1ab65ef263f7316e2a286dbc153eed63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_632a2b8764eddde5b7659183b5835674 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73a53f4802f872d684f8a3db1320131a = $(`<div id="html_73a53f4802f872d684f8a3db1320131a" style="width: 100.0%; height: 100.0%;">西坝不夜城<br>分组: 1</div>`)[0];
+                popup_632a2b8764eddde5b7659183b5835674.setContent(html_73a53f4802f872d684f8a3db1320131a);
+            
+        
+
+        marker_563d675e41873511423098d43f437024.bindPopup(popup_632a2b8764eddde5b7659183b5835674)
+        ;
+
+        
+    
+    
+            marker_563d675e41873511423098d43f437024.bindTooltip(
+                `<div>
+                     西坝不夜城
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_563d675e41873511423098d43f437024.setIcon(icon_1ab65ef263f7316e2a286dbc153eed63);
+            
+    
+            var marker_5460bb087d812a391dbc4690adf429c2 = L.marker(
+                [30.653611, 111.294444],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_b1e8c75be84459031d4dce725656e63a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_504c6a94b1d8138a4d40ebe5eaaa5b26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_985241b95bed67309b90c9f692fcb58f = $(`<div id="html_985241b95bed67309b90c9f692fcb58f" style="width: 100.0%; height: 100.0%;">卷桥河湿地公园<br>分组: 2</div>`)[0];
+                popup_504c6a94b1d8138a4d40ebe5eaaa5b26.setContent(html_985241b95bed67309b90c9f692fcb58f);
+            
+        
+
+        marker_5460bb087d812a391dbc4690adf429c2.bindPopup(popup_504c6a94b1d8138a4d40ebe5eaaa5b26)
+        ;
+
+        
+    
+    
+            marker_5460bb087d812a391dbc4690adf429c2.bindTooltip(
+                `<div>
+                     卷桥河湿地公园
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5460bb087d812a391dbc4690adf429c2.setIcon(icon_b1e8c75be84459031d4dce725656e63a);
+            
+    
+            var marker_76cb27e8310cced786a18d0e002d6a67 = L.marker(
+                [30.713889, 111.291667],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_37926e38a6d84c52f46cee6772090c59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3fadc682daacbe3542b3516b4dfcb416 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e3a3ad005d16e04f0b193c557f02b4e = $(`<div id="html_3e3a3ad005d16e04f0b193c557f02b4e" style="width: 100.0%; height: 100.0%;">宜昌夷陵广场<br>分组: 1</div>`)[0];
+                popup_3fadc682daacbe3542b3516b4dfcb416.setContent(html_3e3a3ad005d16e04f0b193c557f02b4e);
+            
+        
+
+        marker_76cb27e8310cced786a18d0e002d6a67.bindPopup(popup_3fadc682daacbe3542b3516b4dfcb416)
+        ;
+
+        
+    
+    
+            marker_76cb27e8310cced786a18d0e002d6a67.bindTooltip(
+                `<div>
+                     宜昌夷陵广场
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_76cb27e8310cced786a18d0e002d6a67.setIcon(icon_37926e38a6d84c52f46cee6772090c59);
+            
+    
+            var marker_c12546607aac3bd95cb5c14661a47f46 = L.marker(
+                [30.706944, 111.295833],
+                {
+}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+            var icon_e90ba6b6993987ff6b426ade22a5bcb5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1512315df94e6f57d300c2196f35a78e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c123a2a9fd36c9507c8695f9d2b357c2 = $(`<div id="html_c123a2a9fd36c9507c8695f9d2b357c2" style="width: 100.0%; height: 100.0%;">滨江公园<br>分组: 1</div>`)[0];
+                popup_1512315df94e6f57d300c2196f35a78e.setContent(html_c123a2a9fd36c9507c8695f9d2b357c2);
+            
+        
+
+        marker_c12546607aac3bd95cb5c14661a47f46.bindPopup(popup_1512315df94e6f57d300c2196f35a78e)
+        ;
+
+        
+    
+    
+            marker_c12546607aac3bd95cb5c14661a47f46.bindTooltip(
+                `<div>
+                     滨江公园
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c12546607aac3bd95cb5c14661a47f46.setIcon(icon_e90ba6b6993987ff6b426ade22a5bcb5);
+            
+    
+            var poly_line_7316b5a653bb09db223f4cc10f153f06 = L.polyline(
+                [[30.704167, 111.283333], [30.708889, 111.273056], [30.745833, 111.297222], [30.706944, 111.295833], [30.704167, 111.283333]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_c61217f9c468d382aa2bbb6a519350b9);
+        
+    
+        var popup_6a535ac30cb701b345d78f219f3b648c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff3381c9864556b8ac8664d9cf0c158e = $(`<div id="html_ff3381c9864556b8ac8664d9cf0c158e" style="width: 100.0%; height: 100.0%;">第 1 组区域</div>`)[0];
+                popup_6a535ac30cb701b345d78f219f3b648c.setContent(html_ff3381c9864556b8ac8664d9cf0c158e);
+            
+        
+
+        poly_line_7316b5a653bb09db223f4cc10f153f06.bindPopup(popup_6a535ac30cb701b345d78f219f3b648c)
+        ;
+
+        
+    
+</script>
+</html>
